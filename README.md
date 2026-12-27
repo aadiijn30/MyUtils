@@ -55,8 +55,8 @@ Each method has a no-argument form and a `(String prompt)` form.
 ## Build
 
 ```bash
-javac -d classes src/com/myutils/stdin/Keyboard.java
-jar cf dist/myutils.jar -C classes com
+javac -d classes src\com\myutils\stdin\Keyboard.java
+jar -cvf ..\dist\myutils.jar com
 ```
 
 ## Known limitations
